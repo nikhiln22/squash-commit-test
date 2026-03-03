@@ -1,3 +1,5 @@
 {
-    "name":"test"
+    "name":"test",
+    "age":10,
+    "occupation":"farmer"
 }
